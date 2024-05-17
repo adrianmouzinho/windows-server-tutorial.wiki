@@ -1,4 +1,4 @@
-Bem-vindo a wiki do tutorial do Windows Server 2019!
+Bem-vindo ao wiki do tutorial de implementação do Windows Server 2019!
 
 ### Sumário
 
